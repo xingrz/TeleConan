@@ -3932,3 +3932,12 @@
 - num: 1282
   maps_to:
     episode_num: 1222
+- num: 1283
+  maps_to:
+    episode_num: 1223
+- num: 1284
+  maps_to:
+    episode_num: 1224
+- num: 1285
+  maps_to:
+    episode_num: 1225
